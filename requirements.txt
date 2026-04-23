@@ -1,0 +1,6 @@
+xgboost
+streamlit
+pandas
+plotly
+seaborn
+
